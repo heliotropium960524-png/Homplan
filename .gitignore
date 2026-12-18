@@ -1,0 +1,6 @@
+# 빌드 결과물
+HomnetCalendar/build/
+HomnetCalendar/dist/
+HomnetCalendar/*.spec
+__pycache__/
+*.pyc
